@@ -1,0 +1,13 @@
+{
+  "appId": "com.exemplo.exemplojogodeplataforma",
+  "appName": "Exemplo: Jogo de Plataforma",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  },
+  "backgroundColor": "#dceefb"
+}
